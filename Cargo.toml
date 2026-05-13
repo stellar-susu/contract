@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts/circle_factory",
+    "contracts/circle_escrow",
+    "contracts/reputation",
+]
+
+[workspace.dependencies]
+soroban-sdk = { version = "26.0.0", features = ["testutils"] }
